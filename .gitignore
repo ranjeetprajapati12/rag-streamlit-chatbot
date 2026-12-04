@@ -11,3 +11,4 @@ build/
 dist/
 wheels/
 *.egg-info
+ragas_evaluation_report.csv
